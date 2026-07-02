@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "name": "Atari 2600",
+    "price": 450,
+    "imgUrl": "/imgs/atari.png",
+    "description": "Console pioneiro dos anos 70. Com joystick clássico e biblioteca de centenas de títulos, o Atari 2600 revolucionou o entretenimento doméstico.",
+    "longDescription": "O Atari 2600 é um dos consoles mais icônicos da história dos videogames, lançado originalmente em 1977 pela Atari Inc. como Video Computer System. Com seu design característico em madeira e plástico preto, e acompanhado do lendário joystick de um botão, ele levou os jogos de arcade para dentro das casas de milhões de famílias ao redor do mundo. Este exemplar está em ótimo estado de conservação, acompanhado do console principal, um joystick original e fonte de alimentação. O cartucho é intercambiável, suportando centenas de títulos da biblioteca Atari. Uma peça de colecionador genuína para qualquer entusiasta da história dos games."
+  },
+  {
+    "id": 2,
+    "name": "Game Boy Color",
+    "price": 380,
+    "imgUrl": "/imgs/gbc.png",
+    "description": "O portátil que coloriu a infância de uma geração. Tela colorida, design translúcido icônico e compatível com todos os jogos de Game Boy.",
+    "longDescription": "Lançado pela Nintendo em 1998, o Game Boy Color foi um salto significativo na linha de portáteis da empresa, trazendo uma tela colorida de 160×144 pixels e processador aprimorado. Este exemplar está na icônica versão translúcida roxa 'Atomic Purple', que permite ver os componentes internos — um design moderno e arrojado para a época. Compatível com toda a biblioteca de Game Boy original e com os títulos exclusivos de GBC, ele oferece um catálogo imenso para explorar. Inclui console em ótimo estado, tampa de bateria original e botões com excelente resposta. Pilhas não inclusas. Uma relíquia da era de ouro dos portáteis."
+  },
+  {
+    "id": 3,
+    "name": "Mega Drive",
+    "price": 520,
+    "imgUrl": "/imgs/megadrive.png",
+    "description": "O console 16-bit da Sega que trouxe Sonic, Streets of Rage e gráficos impressionantes para os lares nos anos 90.",
+    "longDescription": "O Sega Mega Drive, lançado no Japão em 1988 e no Brasil em 1990 pela Tec Toy, é um dos consoles mais amados da história. Com seu poderoso processador Motorola 68000 de 16 bits, ele entregou gráficos e áudio muito além do que os concorrentes ofereciam na época. Ficou famoso por abrigar franquias como Sonic the Hedgehog, Streets of Rage, Mortal Kombat e Golden Axe. Este exemplar inclui o console principal, um controle de 6 botões, cabo de energia e cabo de vídeo RCA. O slot de cartuchos funciona perfeitamente com toda a biblioteca Mega Drive. Condição visual excelente, com marcas mínimas de uso. Peça indispensável em qualquer coleção retro séria."
+  },
+  {
+    "id": 4,
+    "name": "Nintendinho (NES)",
+    "price": 680,
+    "imgUrl": "/imgs/nintendinho.png",
+    "description": "O console que salvou a indústria dos videogames. Lar do Mario, Zelda, Contra e centenas de clássicos que definiram o que é jogar videogame.",
+    "longDescription": "O Nintendo Entertainment System (NES), carinhosamente chamado de Nintendinho no Brasil, foi lançado em 1985 e se tornou o console responsável por reerguer a indústria dos videogames após o crash de 1983. Com um catálogo lendário contendo títulos como Super Mario Bros., The Legend of Zelda, Mega Man, Contra e Duck Hunt, ele definiu o que seria um videogame moderno. Este exemplar inclui o console principal, dois controles originais e adaptadores necessários. O mecanismo de cartucho foi limpo e ajustado para garantir leitura confiável. Uma peça histórica que representa a fundação de tudo o que conhecemos como cultura gamer."
+  },
+  {
+    "id": 5,
+    "name": "Super Mario 64",
+    "price": 290,
+    "imgUrl": "/imgs/sm64.webp",
+    "description": "O cartucho que revolucionou os games 3D. A aventura de Mario no Castelo da Princesa com 120 estrelas para coletar no Nintendo 64.",
+    "longDescription": "Lançado em 1996 como título de estreia do Nintendo 64, Super Mario 64 foi um divisor de águas nos videogames, sendo um dos primeiros títulos com câmera livre e movimentação em ambiente tridimensional totalmente explorado. Mario deve resgatar a Princesa Peach das garras de Bowser coletando as 120 Power Stars espalhadas pelos 15 mundos únicos do jogo. O design de fases inovador, as mecânicas de salto perfeitamente calibradas e a trilha sonora composta por Koji Kondo tornaram este jogo uma obra-prima atemporal. Este cartucho original está em excelente estado, com a etiqueta bem preservada e os contatos de ouro limpos e funcionais. Compatível com Nintendo 64 original."
+  },
+  {
+    "id": 6,
+    "name": "Castlevania: Bloodlines",
+    "price": 320,
+    "imgUrl": "/imgs/castlevania.png",
+    "description": "Cartucho original para Mega Drive. Uma das joias escondidas da Sega com gráficos impressionantes e a jogabilidade clássica da série Castlevania.",
+    "longDescription": "Castlevania: Bloodlines foi lançado pela Konami em 1994 exclusivamente para o Sega Mega Drive. Considerado um dos melhores jogos do console, ele se destaca por utilizar ao máximo o hardware da Sega com efeitos de escalonamento e rotação impressionantes para a época. A história segue John Morris e Eric Lecarde em uma jornada pela Europa para derrotar Dracula. Com dois personagens jogáveis com estilos distintos, trilha sonora marcante e level design inspirado, é uma das entradas mais subestimadas — e queridas — da longeva franquia Castlevania. Este cartucho original está em ótimo estado, com a etiqueta intacta e funcionamento perfeito."
+  },
+  {
+    "id": 7,
+    "name": "Sonic the Hedgehog",
+    "price": 180,
+    "imgUrl": "/imgs/sonic.png",
+    "description": "O cartucho que apresentou o ouriço mais veloz do mundo ao Mega Drive. Velocidade, atitude e rings para coletar no clássico de 1991 da Sega.",
+    "longDescription": "Lançado pela Sega em 1991 como título de estreia do Mega Drive no Ocidente, Sonic the Hedgehog foi a resposta da Sega ao domínio da Nintendo com Mario — e foi um sucesso absoluto. Apresentando o ouriço azul mais rápido do planeta, o jogo introduziu um estilo de gameplay baseado em velocidade e momentum que se tornaria a marca registrada da franquia. Com seis Zones repletas de springs, loops e obstáculos, e o vilão Dr. Robotnik, a aventura é intensa e gratificante do início ao fim. Esta é a versão brasileira para Mega Drive, publicada pela Tec Toy, em ótimo estado de conservação. Peça essencial para qualquer colecionador da geração 16-bit."
+  },
+  {
+    "id": 8,
+    "name": "Zelda: Ocarina of Time",
+    "price": 350,
+    "imgUrl": "/imgs/zelda.webp",
+    "description": "O cartucho do N64 que muitos consideram o melhor jogo de todos os tempos. Link, a Ocarina e uma aventura épica em Hyrule esperam por você.",
+    "longDescription": "Lançado em 1998 para o Nintendo 64, The Legend of Zelda: Ocarina of Time é amplamente considerado um dos maiores jogos já criados. Produzido por Shigeru Miyamoto e Eiji Aonuma, o game transportou a série Zelda para o universo 3D com maestria absoluta, apresentando o revolucionário sistema de combate Lock-On (Z-targeting) que influenciou toda a indústria. Link deve percorrer Hyrule por duas linhas do tempo — criança e adulto — para derrotar Ganondorf e salvar o reino. Com dungeons inteligentemente projetadas, trilha sonora extraordinária de Koji Kondo e um mundo rico em segredos, o jogo oferece dezenas de horas de conteúdo. Este cartucho original está em estado impecável, etiqueta preservada e contatos funcionando perfeitamente."
+  }
+]
